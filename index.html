@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+    <meta
+      name="description"
+      content="BadgeMaxxer: uma central visual para acompanhar recursos de badges do Discord em Windows, Linux, macOS e Android."
+    />
+    <title>BadgeMaxxer | Discord badge leveling</title>
+    <link rel="icon" href="./assets/icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="nav-wrap">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="BadgeMaxxer, início">
+          <img src="./assets/icon.png" alt="" />
+          <span>BADGE<strong>MAXXER</strong></span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">Recursos</a>
+          <a href="#install">Instalação</a>
+          <a href="#guides">Guias</a>
+        </div>
+        <a class="button button-small" href="#install">
+          Começar
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Discord badge utility</div>
+          <h1>Suba de nível.<br /><em>Sem complicação.</em></h1>
+          <p class="hero-lede">
+            Uma central visual para Game Time, Game Variety e Go Live Streaming,
+            com suporte para desktop, servidor e Android.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#install">Instalar agora <span aria-hidden="true">↓</span></a>
+            <a class="button button-ghost" href="https://github.com/shizukihell-ctrl/BadgeMaxxer" target="_blank" rel="noreferrer">
+              Ver no GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="meta-row">
+            <span><i></i> Python 3.9+</span>
+            <span><i></i> 4 plataformas</span>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Prévia do terminal BadgeMaxxer">
+          <div class="panel-glow"></div>
+          <div class="terminal">
+            <div class="terminal-bar">
+              <div class="dots"><b></b><b></b><b></b></div>
+              <span>badgemaxxer</span>
+              <span class="status">● online</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-heading">
+                <span>MAIN MENU</span>
+                <small>ESC / Q para sair</small>
+              </div>
+              <div class="menu-list">
+                <button class="menu-item" type="button"><span>01</span>Level up all</button>
+                <button class="menu-item active" type="button"><span>02</span>Game Time <b>›</b></button>
+                <button class="menu-item" type="button"><span>03</span>Game Variety</button>
+                <button class="menu-item" type="button"><span>04</span>Streaming</button>
+                <button class="menu-item" type="button"><span>05</span>Start Watcher</button>
+                <button class="menu-item" type="button"><span>06</span>Manage Accounts</button>
+              </div>
+              <div class="terminal-footer">
+                <span><kbd>↑</kbd><kbd>↓</kbd> navegar</span>
+                <span><kbd>Enter</kbd> selecionar</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card card-game">
+            <div class="badge-icon">GT</div>
+            <div><small>GAME TIME</small><strong>18.4h</strong></div>
+          </div>
+          <div class="floating-card card-variety">
+            <div class="badge-icon">GV</div>
+            <div><small>VARIEDADE</small><strong>72 jogos</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="badges-strip" aria-label="Badges suportados">
+        <div class="stat"><strong>03</strong><span>Badges suportadas</span></div>
+        <div class="stat"><strong>04</strong><span>Sistemas compatíveis</span></div>
+        <div class="stat"><strong>24h</strong><span>Limite diário observado</span></div>
+        <div class="stat"><strong>1</strong><span>Ferramenta centralizada</span></div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> Recursos</div>
+            <h2>Três badges.<br /><em>Um único painel.</em></h2>
+          </div>
+          <p>Escolha o modo desejado, configure a rotina e acompanhe o progresso da sua conta.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card featured">
+            <div class="feature-number">01</div>
+            <div class="feature-icon game-time">GT</div>
+            <h3>Game Time</h3>
+            <p>Stand-ins no aplicativo desktop, modo móvel ou execução por endpoint.</p>
+            <div class="feature-tags"><span>Desktop</span><span>Mobile</span><span>Server</span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">02</div>
+            <div class="feature-icon game-variety">GV</div>
+            <h3>Game Variety</h3>
+            <p>Sessões curtas com o catálogo detectável de jogos do Discord.</p>
+            <div class="feature-tags"><span>Catálogo</span><span>Automático</span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">03</div>
+            <div class="feature-icon streaming">GL</div>
+            <h3>Go Live</h3>
+            <p>Streaming em canal de voz, com tempos, pausas e Watcher em conta secundária.</p>
+            <div class="feature-tags"><span>Voice</span><span>Watcher</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="install-section" id="install">
+        <div class="install-copy">
+          <div class="eyebrow"><span></span> Instalação rápida</div>
+          <h2>Pronto em<br /><em>um comando.</em></h2>
+          <p>Abra o terminal correspondente ao seu sistema e execute o comando abaixo.</p>
+        </div>
+
+        <div class="install-console">
+          <div class="platform-tabs" role="tablist" aria-label="Plataforma">
+            <button class="platform-tab active" type="button" role="tab" aria-selected="true" data-platform="windows">Windows</button>
+            <button class="platform-tab" type="button" role="tab" aria-selected="false" data-platform="linux">Linux</button>
+            <button class="platform-tab" type="button" role="tab" aria-selected="false" data-platform="macos">macOS</button>
+            <button class="platform-tab" type="button" role="tab" aria-selected="false" data-platform="android">Android</button>
+          </div>
+          <div class="command-box">
+            <code id="install-command">irm https://github.com/ItzMeShadow999/BadgeMaxxer/releases/latest/download/install.ps1 | iex</code>
+            <button id="copy-command" type="button" aria-label="Copiar comando">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h11v11H8zM5 16H4V5h11v1" /></svg>
+              <span>Copiar</span>
+            </button>
+          </div>
+          <div class="install-note">
+            <span id="platform-note">PowerShell — não use o Prompt de Comando.</span>
+            <a id="platform-guide" href="./docs/windows.md" target="_blank" rel="noreferrer">Ler guia <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="guides-section" id="guides">
+        <div class="section-heading compact">
+          <div>
+            <div class="eyebrow"><span></span> Documentação</div>
+            <h2>Guias por plataforma.</h2>
+          </div>
+        </div>
+        <div class="guide-grid">
+          <a href="./docs/windows.md" target="_blank" rel="noreferrer"><span>01</span><strong>Windows</strong><b>↗</b></a>
+          <a href="./docs/linux.md" target="_blank" rel="noreferrer"><span>02</span><strong>Linux</strong><b>↗</b></a>
+          <a href="./docs/macos.md" target="_blank" rel="noreferrer"><span>03</span><strong>macOS</strong><b>↗</b></a>
+          <a href="./docs/android.md" target="_blank" rel="noreferrer"><span>04</span><strong>Android</strong><b>↗</b></a>
+          <a href="./docs/server.md" target="_blank" rel="noreferrer"><span>05</span><strong>Server</strong><b>↗</b></a>
+          <a href="./docs/troubleshooting.md" target="_blank" rel="noreferrer"><span>06</span><strong>Problemas</strong><b>↗</b></a>
+        </div>
+      </section>
+
+      <aside class="warning">
+        <div class="warning-mark">!</div>
+        <div>
+          <strong>Aviso importante</strong>
+          <p>Este projeto usa token de usuário e envia atividade gerada ao Discord, o que pode violar os Termos de Serviço e resultar em banimento. Use por sua conta e risco, preferencialmente em uma conta descartável.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><img src="./assets/icon.png" alt="" /><span>BADGE<strong>MAXXER</strong></span></a>
+      <p>Não afiliado ao Discord.</p>
+      <a href="https://github.com/shizukihell-ctrl/BadgeMaxxer" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
